@@ -21,31 +21,34 @@ Alguns deles são:
 
 Para possuir um SOC de sucesso é necessário que haja uma forte relação entre pessoas, processos e tecnologia:
 
-_Pessoas_
+**_Pessoas_**
+
 Os analistas que fazem parte do SOC precisam ser treinados e familiarizados com diferentes tipos de alertas e cenários de ataque, além de serem totalmente adaptáveis as ameaças que surgem diariamente e dispostos a demandar algum tempo realizando pesquisas eficazes.
 
-_Processos_
+**_Processos_**
+
 Para ganhar maturidade é preciso estar alinhado com diferentes tipos de requisitos de segurança, como: NIST, PCI e HIPAA. Processos exigem extrema padronização de ações para garantir que nada passe despercebido e nenhum ponto que deveria haver atenção está sendo deixado de lado.
 
-_Tecnologias_
+**_Tecnologias_**
+
 É necessário acompanhar o mercado e as movimentações tecnológicas para encontrar a melhor solução de segurança para a realidade do negócio em que está inserido.
 
 
 Os papéis de cada analista do time SOC e sua Matriz de responsabilidade, precisam ser bem estabelecidos:
 
-**SOC Analyst**
+**_SOC Analyst_**
 Geralmente divididos por níveis (N1, N2, N3), de acordo com a estrutura do SOC e capacidade técnica dos analistas. Sua responsabilidade principal é classificar um alerta, buscar sua causa raiz e recomendar medidas corretivas.
 
-## Incident Responder
+**_Incident Responder_**
 O Incident Response Officer é o analista que participará da tecção de ameaças, realiza a avaliação inicial de violações de segurança.
 
-**Threat Hunter**
+**_Threat Hunter_**
 Este membro da equipe tem o propósito de encontrar vulnerabilidades antes que um hacker (Black-hat, Gray-hat) possa explorá-lo.
 
-**Security Engineer**
+**_Security Engineer_**
 Mantém a infraestrutura da solução de SIEM (Security Information and Event Management) e produtos do SOC, esta pessoa é responsável por realizar as configurações de integração entre as soluções, por exemplo, preparar a conexão entre SIEM e SOAR (Security orchestration, automation and response).
 
-**SOC Manager**
+**_SOC Manager_**
 Tem função de gestão, reunindo algumas responsabilidades principais, como, orçamentárias, estratégicas, liderança e gestão da operação, este nível não lida com a parte técnica e sim com a parte executiva.
 
 # SOC ANALYST - RESPONSABILIDADES
