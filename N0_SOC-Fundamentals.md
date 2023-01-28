@@ -37,18 +37,23 @@ Para ganhar maturidade é preciso estar alinhado com diferentes tipos de requisi
 Os papéis de cada analista do time SOC e sua Matriz de responsabilidade, precisam ser bem estabelecidos:
 
 * **_SOC Analyst_**
+
 Geralmente divididos por níveis (N1, N2, N3), de acordo com a estrutura do SOC e capacidade técnica dos analistas. Sua responsabilidade principal é classificar um alerta, buscar sua causa raiz e recomendar medidas corretivas.
 
 * **_Incident Responder_**
+
 O Incident Response Officer é o analista que participará da tecção de ameaças, realiza a avaliação inicial de violações de segurança.
 
 * **_Threat Hunter_**
+
 Este membro da equipe tem o propósito de encontrar vulnerabilidades antes que um hacker (Black-hat, Gray-hat) possa explorá-lo.
 
 * **_Security Engineer_**
+
 Mantém a infraestrutura da solução de SIEM (Security Information and Event Management) e produtos do SOC, esta pessoa é responsável por realizar as configurações de integração entre as soluções, por exemplo, preparar a conexão entre SIEM e SOAR (Security orchestration, automation and response).
 
 * **_SOC Manager_**
+
 Tem função de gestão, reunindo algumas responsabilidades principais, como, orçamentárias, estratégicas, liderança e gestão da operação, este nível não lida com a parte técnica e sim com a parte executiva.
 
 # SOC ANALYST - RESPONSABILIDADES
