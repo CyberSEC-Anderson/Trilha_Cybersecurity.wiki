@@ -1,4 +1,4 @@
-# INTRODUÇÃO
+# INTRODUÇÃO - RESUMO
 
 Security Operation Center (SOC) é o nome dado ao time de segurança da informação responsável por monitorar o ambiente organizacional. Sua finalidade é detectar, analizar e responder aos incidentes de cibersegurança com o apoio de tecnologias, pessoas e processos.
 
@@ -21,13 +21,13 @@ Alguns deles são:
 
 Para possuir um SOC de sucesso é necessário que haja uma forte relação entre pessoas, processos e tecnologia:
 
-## Pessoas
+_Pessoas_
 Os analistas que fazem parte do SOC precisam ser treinados e familiarizados com diferentes tipos de alertas e cenários de ataque, além de serem totalmente adaptáveis as ameaças que surgem diariamente e dispostos a demandar algum tempo realizando pesquisas eficazes.
 
-## Processos
+_Processos_
 Para ganhar maturidade é preciso estar alinhado com diferentes tipos de requisitos de segurança, como: NIST, PCI e HIPAA. Processos exigem extrema padronização de ações para garantir que nada passe despercebido e nenhum ponto que deveria haver atenção está sendo deixado de lado.
 
-## Tecnologias
+_Tecnologias_
 É necessário acompanhar o mercado e as movimentações tecnológicas para encontrar a melhor solução de segurança para a realidade do negócio em que está inserido.
 
 
@@ -48,4 +48,4 @@ Mantém a infraestrutura da solução de SIEM (Security Information and Event Ma
 **SOC Manager**
 Tem função de gestão, reunindo algumas responsabilidades principais, como, orçamentárias, estratégicas, liderança e gestão da operação, este nível não lida com a parte técnica e sim com a parte executiva.
 
-# INTRODUÇÃO
+# SOC ANALYST - RESPONSABILIDADES
