@@ -18,8 +18,8 @@ Alguns deles são:
 * Command SOC
   * Neste modelo, um grupo de analistas seniores supervisionam SOC's menores numa grande região, modelo utilizado principalmente em Provedores de Telecomunicação e Agências de Defesa.
 
-Para possuir um SOC de sucesso é necessário que haja uma forte relação entre pessoas, processos e tecnologia.
 
+Para possuir um SOC de sucesso é necessário que haja uma forte relação entre pessoas, processos e tecnologia:
 
 ## Pessoas
 Os analistas que fazem parte do SOC precisam ser treinados e familiarizados com diferentes tipos de alertas e cenários de ataque, além de serem totalmente adaptáveis as ameaças que surgem diariamente e dispostos a demandar algum tempo realizando pesquisas eficazes.
@@ -29,3 +29,21 @@ Para ganhar maturidade é preciso estar alinhado com diferentes tipos de requisi
 
 ## Tecnologias
 É necessário acompanhar o mercado e as movimentações tecnológicas para encontrar a melhor solução de segurança para a realidade do negócio em que está inserido.
+
+
+Os papéis de cada analista do time SOC e sua Matriz de responsabilidade, precisam ser bem estabelecidos:
+
+## SOC Analyst
+Geralmente divididos por níveis (N1, N2, N3), de acordo com a estrutura do SOC e capacidade técnica dos analistas. Sua responsabilidade principal é classificar um alerta, buscar sua causa raiz e recomendar medidas corretivas.
+
+## Incident Responder
+O Incident Response Officer é o analista que participará da tecção de ameaças, realiza a avaliação inicial de violações de segurança.
+
+## Threat Hunter
+Este membro da equipe tem o propósito de encontrar vulnerabilidades antes que um hacker (Black-hat, Gray-hat) possa explorá-lo.
+
+## Security Engineer
+Mantém a infraestrutura da solução de SIEM (Security Information and Event Management) e produtos do SOC, esta pessoa é responsável por realizar as configurações de integração entre as soluções, por exemplo, preparar a conexão entre SIEM e SOAR (Security orchestration, automation and response).
+
+## SOC Manager
+Tem função de gestão, reunindo algumas responsabilidades principais, como, orçamentárias, estratégicas, liderança e gestão da operação, este nível não lida com a parte técnica e sim com a parte executiva.
