@@ -7,10 +7,10 @@ Existem diferentes modelos de SOC que uma empresa pode adotar, dependendo de seu
 Alguns deles são:
 
 * In-house SOC
-* * A empresa dispõe do seu próprio time de cybersecurity que terá a função de SOC, neste caso o orçamento é um ponto de atenção para a empresa.
+ * A empresa dispõe do seu próprio time de cybersecurity que terá a função de SOC, neste caso o orçamento é um ponto de atenção para a empresa.
   
 * Virtual SOC
-* * O time de cybersecurity não possui um ambiente próprio de trabalho, sendo assim, trabalham remotamente em diferentes localidades.
+ * O time de cybersecurity não possui um ambiente próprio de trabalho, sendo assim, trabalham remotamente em diferentes localidades.
   
 * Co-managed SOC
-* * Consiste em um SOC interno trabalhando em conjunto com um Managed Security Service Privider (MSSP) externo à organização, neste modelo a coordenação das equipes internas e externas é muito importante.
+ * Consiste em um SOC interno trabalhando em conjunto com um Managed Security Service Privider (MSSP) externo à organização, neste modelo a coordenação das equipes internas e externas é muito importante.
