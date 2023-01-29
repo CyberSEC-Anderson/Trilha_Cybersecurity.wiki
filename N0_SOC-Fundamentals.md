@@ -57,3 +57,17 @@ Mantém a infraestrutura da solução de SIEM (Security Information and Event Ma
 Tem função de gestão, reunindo algumas responsabilidades principais, como, orçamentárias, estratégicas, liderança e gestão da operação, este nível não lida com a parte técnica e sim com a parte executiva.
 
 # SOC ANALYST - RESPONSABILIDADES
+
+Analistas do SOC são os primeiros a investigar as ameaças identificadas nos sistemas/rede organizacionais, quando necessário realiza o escalonamento dos incidentes para analistas de níveis técnicos superiores tornando possível a contenção da ameaça.
+
+Algumas de suas funções de rotina são:
+Examinar alertas do SIEM determinando quais ameaças são reais ou falsos positivos, utilizando diferentes produtos, serviços e soluções de segurança como: Endpoint Detection and Response (EDR), Extended Detection and Response (XDR) Log Management e SOAR.
+
+Porém, é importante que um analista de SOC não dependa de ferramentas ou produtos de segurança para analisar as ameaças. Para que isso seja possível o profissional deve buscar competências em uma gama de setores, sendo alguns deles:
+
+
+
+
+
+
+
