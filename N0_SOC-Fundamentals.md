@@ -63,11 +63,17 @@ Analistas do SOC são os primeiros a investigar as ameaças identificadas nos si
 Algumas de suas funções de rotina são:
 Examinar alertas do SIEM determinando quais ameaças são reais ou falsos positivos, utilizando diferentes produtos, serviços e soluções de segurança como: Endpoint Detection and Response (EDR), Extended Detection and Response (XDR) Log Management e SOAR.
 
-Porém, é importante que um analista de SOC não dependa de ferramentas ou produtos de segurança para analisar as ameaças. Para que isso seja possível o profissional deve buscar competências em uma gama de setores, sendo alguns deles:
+Porém, é importante que um analista de SOC não dependa de ferramentas ou produtos de segurança para analisar corretamente as ameaças. Para que isso seja possível o profissional deve buscar competências em uma gama de setores, sendo alguns deles:
 
+* **_Operating Systems (O.S.)_**
 
+Para detectar um comportamento anormal no sistema é necessário que primeiramente o analista possa identificar um comportamento normal, por isso, é importante conhecer o básico da lógica de funcionamento de Sistemas Operacionais Windows/Linux.
 
+* **_Network_**
 
+No dia-a-dia, o analista terá contato uma série de endereços IP's e URL's maliciosas e precisará avaliar se algum dispositivo interno está tentando realizar conexão com esses endereços, por isso é necessário entender o básico sobre rede de computadores e protocolos.
 
+* **_Malware Analysis_**
 
+Em algum momento o analista encontrará um software malicioso na rede, para entender seu objetivo será necessário ter certas habilidades relacionadas a Malware Analysis e principalmente uma boa lógica de programação para entender o mínimo de seu comportamento e exploração.
 
