@@ -77,3 +77,6 @@ No dia-a-dia, o analista terá contato uma série de endereços IP's e URL's mal
 
 Em algum momento o analista encontrará um software malicioso na rede, para entender seu objetivo será necessário ter certas habilidades relacionadas a Malware Analysis e principalmente uma boa lógica de programação para entender o mínimo de seu comportamento e exploração.
 
+* **_Thinking outside the box_**
+
+Uma das habilidades que considero mais importantes para um analista de SOC é pensar de forma criativa, pois os vetores de ataques mudam frequentemente, e pensar fora da caixa na maioria das vezes traz linhas de pensamento e soluções que não poderiam ser encontradas de outra forma.
