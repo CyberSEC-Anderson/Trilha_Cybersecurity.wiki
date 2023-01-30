@@ -133,4 +133,17 @@ A utilização de um SOAR pode economizar muito tempo para um analista de SOC, p
 ![image](https://user-images.githubusercontent.com/123386609/215611121-625128fa-3fb0-4da0-8de7-a016137e3db9.png)
 
 * **_Threat Inteligence_**
-Também conhecida como Threat Intel, é a varredura de sites, blogs, fóruns, ferramentas de comunicação, disponíveis na surface e dark web buscando identificar correlação de palavras chave de uma organização nesses ambientes, como por exemplo vazamento de dados ou vulnerabilidades sendo vendidas na dark web por hackers (Black-hat, Gray-hat). 
+Também conhecida como Threat Intel, é a varredura de sites, blogs, fóruns, ferramentas de comunicação, disponíveis na surface e dark web buscando identificar correlação de palavras chave de uma organização nesses ambientes, como por exemplo vazamento de dados ou vulnerabilidades sendo vendidas na dark web por hackers (Black-hat, Gray-hat).
+
+# LINKS ÚTEIS - TESTES ONLINE
+
+* https://www.virustotal.com/
+* https://talosintelligence.com/
+* https://www.abuseipdb.com/
+* https://www.processchecker.com/file.php
+* https://sitelookup.mcafee.com/
+* https://mxtoolbox.com/
+* https://registro.br/tecnologia/ferramentas/whois/
+
+
+Autor: Anderson (www.linkedin.com/in/ls-anderson)
