@@ -90,6 +90,6 @@ Na profissão de SOC algumas soluções e serviços de segurança são frequente
 
 * Algumas soluções conhecidas são: IBM QRadar, ArcSight ESM, FortiSIEM, Splunk, entre outros.
 
-![ArcSight ESM](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.predictiveanalyticstoday.com%2Farcsight-esm%2F&psig=AOvVaw1MBLr27Cj2Xj5XSJi2kgXR&ust=1675201110949000&source=images&cd=vfe&ved=0CBAQjRxqFwoTCPCV78qg8PwCFQAAAAAdAAAAABAK)
+![ArcSight ESM](https://www.google.com/imgres?imgurl=https%3A%2F%2Fwww.predictiveanalyticstoday.com%2Fwp-content%2Fuploads%2F2017%2F06%2FArcSight-1000x610.jpg&imgrefurl=https%3A%2F%2Fwww.predictiveanalyticstoday.com%2Farcsight-esm%2F&tbnid=TamzvhE2VO66zM&vet=12ahUKEwj7tLfKoPD8AhVAN7kGHQVfBZYQMygDegUIARDGAQ..i&docid=h0fCiSgLz06jiM&w=1000&h=610&q=ArcSight%20ESM&hl=pt-BR&ved=2ahUKEwj7tLfKoPD8AhVAN7kGHQVfBZYQMygDegUIARDGAQ)
 
 
