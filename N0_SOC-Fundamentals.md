@@ -135,6 +135,27 @@ A utilização de um SOAR pode economizar muito tempo para um analista de SOC, p
 * **_Threat Inteligence_**
 Também conhecida como Threat Intel, é a varredura de sites, blogs, fóruns, ferramentas de comunicação, disponíveis na surface e dark web buscando identificar correlação de palavras chave de uma organização nesses ambientes, como por exemplo vazamento de dados ou vulnerabilidades sendo vendidas na dark web por hackers (Black-hat, Gray-hat).
 
+# DICAS E TRUQUES PARA ANÁLISE
+1. Entenda o alerta:
+> Qual o motivo do alerta ter sido disparado?
+> Qual o nome da regra envolvida no alerta e sua descrição?
+> Qual ataque estou enfrentando?
+> Quais dispositivos aparecem no tráfego?
+> Qual a direção do tráfego?
+> Qual é a origem e qual é o destino?
+> Qual protocolo está sendo usado nessa comunicação?
+
+2. Reúna Informações:
+> Relacione os endereços IP's com os dispositivos envolvidos;
+> Quem são os donos desses IP's?
+> O tráfego é interno ou vem da Internet?
+> Caso venha da Internet, qual a reputação do IP? (Veja links úteis)
+> Caso o tráfego venha da rede interna:
+> Qual o hostname do dispositivo?
+> Quem é o usuário associado ao dispositivo?
+> Esse equipamento é compartilhado com vários usuários diferentes?
+> Quando foi o último login do usuário?
+
 # LINKS ÚTEIS - TESTES ONLINE
 
 * https://www.virustotal.com/
