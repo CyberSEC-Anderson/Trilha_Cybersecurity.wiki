@@ -1,3 +1,5 @@
+_Autor: Anderson Silva Lima (www.linkedin.com/in/ls-anderson)_
+
 # INTRODUÇÃO - RESUMO
 
 Security Operation Center (SOC) é o nome dado ao time de segurança da informação responsável por monitorar o ambiente organizacional. Sua finalidade é detectar, analizar e responder aos incidentes de cibersegurança com o apoio de tecnologias, pessoas e processos.
@@ -167,4 +169,4 @@ Também conhecida como Threat Intel, é a varredura de sites, blogs, fóruns, fe
 * https://registro.br/tecnologia/ferramentas/whois/
 
 
-Autor: Anderson (www.linkedin.com/in/ls-anderson)
+_Autor: Anderson Silva Lima (www.linkedin.com/in/ls-anderson)_
