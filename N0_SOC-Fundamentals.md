@@ -90,7 +90,7 @@ Na profissão de SOC algumas soluções e serviços de segurança são frequente
 
 Algumas soluções conhecidas são: IBM QRadar, ArcSight ESM, FortiSIEM, Splunk, entre outros.
 
-* Co-managed SOC
+
   * (ArcSight ESM)
 ![image](https://user-images.githubusercontent.com/123386609/215601846-052899a9-eb89-4bfd-a492-358e7f290a36.png)
 
