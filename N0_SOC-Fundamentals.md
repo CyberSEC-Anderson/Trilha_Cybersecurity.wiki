@@ -83,15 +83,54 @@ Uma das habilidades que considero mais importantes para um analista de SOC é pe
 
 # SOLUÇÕES E SERVIÇOS DE SEGURANÇA UTILIZADAS
 
-Na profissão de SOC algumas soluções e serviços de segurança são frequentemente utilizadas em sua rotina de trabalho, entre elas temos: SIEM, SOAR, EDR, XDR, LOG MANAGEMENT, Threat Inteligence, etc.
+Na profissão de SOC algumas soluções e serviços de segurança são frequentemente utilizadas em sua rotina de trabalho, entre elas temos: SIEM, SOAR, EDR, XDR, LOG MANAGEMENT, Threat Inteligence, etc. Embora existam diversas fabricantes de softwares o funcionamento básico de cada um não diferem um do outro, portanto neste momento entender seu conceito é o suficiente.
 
 * **_SIEM_**
-É uma solução de segurança que provê logs em tempo real de eventos ocorridos no ambiente para que a partir de regras configuradas anteriormente seja possível detectar ameaças à segurança, os logs coletados podem ser filtrados para trazer melhor visualização de um evento específico ou série de eventos relacionados, a partir da análise desses logs, um analista de SOC determina quais deles são ameaças reais ou falsos positivos.
+É uma solução de segurança que provê logs em tempo real de eventos ocorridos no ambiente para que a partir de regras já configuradas seja possível detectar ameaças à segurança, os logs coletados podem ser filtrados para trazer melhor visualização de um evento específico ou série de eventos relacionados, a partir da análise desses logs, um analista de SOC determina quais deles são ameaças reais ou falsos positivos.
 
 * Algumas soluções conhecidas são: IBM QRadar, ArcSight ESM, FortiSIEM, Splunk, entre outros.
   * (ArcSight ESM)
 
 ![image](https://user-images.githubusercontent.com/123386609/215601846-052899a9-eb89-4bfd-a492-358e7f290a36.png)
 
+Ao verificar os detalhes de um alerta é possível ter mais informações relacionados ao evento, como: Hostname, IP address, file Hash, etc.
 
+Um bom analista sabe que nem todos os alertas enviados realmente são ameaças concretas e precisa utilizar de suas habilidades técnicas para separar falsos positivos de ameaças reais.
 
+* **_Log Management_**
+Correlaciona logs provenientes de diferentes fontes e ambientes, como: Operating System, Firewall, Proxy, EDR, XDR, etc. permitindo o gerenciamento de diferentes tipos de logs em um só lugar.
+
+As soluções apresentadas anteriormente são soluções de Identificação de ameaças, as próximas a serem definidas são utilizadas após a identificação, na fase de análise técnica, algumas delas são:
+
+* **_EDR_**
+É uma solução de proteção de Endpoints que combina monitoramento em real-time, coleta de dados baseada em regras, detecção, analise e resposta a incidentes em uma só solução, a partir da visualização de processos, comandos, arquivos e capacidade de isolamento dos Endpoints em situação concreta de Ataque. Mesmo com o isolamento da máquina ela ainda continua a se comunicar apenas com a console, para gerenciamento remoto por parte do analista que responde ao incidente.
+
+* Algumas soluções disponíveis no mercado são: CarbonBlack, SentinelOne, FireEye HX, Trellix EDR (Antiga McAfee).
+  * (Trellix EDR)
+
+![image](https://user-images.githubusercontent.com/123386609/215606669-fe5ebb1e-8d98-4de0-a4e9-65e9cbd6fee4.png)
+
+A partir de um EDR é possível ter uma visualização dos acontecimentos de forma cronológica e como cada ação se relaciona com as demais. Tudo isso visualmente a partir de mapas de correlação gerados pela ferramenta.
+
+* **_XDR_**
+Um XDR é uma evolução do EDR, como seu próprio nome induz, enquanto o EDR faz a Detecção e Resposta a incidentes de segurança o XDR possibilita Detecção e Resposta Estendidas, trazendo mais capacidades de resposta a incidentes de segurança, uma de suas grandes diferenças é a habilidade de capturar dados em camadas superiores, mais distantes do Endpoint em si.
+
+* Algumas soluções são: Trend Micro Vision One, Cortex XDR, entre outros.
+  * (Cortex XDR)
+
+![image](https://user-images.githubusercontent.com/123386609/215608758-e7ad0319-22e0-414e-95f6-e8f799189293.png)
+
+Um XDR tende a ser a mais completa solução de proteção de Endpoints, visto que além das assinaturas de ameaças conhecidas, ela atua com analise comportamental, fazendo com que seja possível detectar um ataque antes do mesmo se concretizar podendo bloquear as ações do hacker (Black-hat, Gray-hat).
+
+Atualmente as soluções de Antivírus convencionais também atuam com proteção baseada em comportamento, porém as capacidades do XDR vão muito além disso, como: analise de vulnerabilidades e patches no Sistema Operacional, possibilidade de importar scripts a serem executados automaticamente nos ativos, isolamento de máquinas infectadas ou com comportamento suspeito, conseguir um live terminal do equipamento, analisar arquivos em Sandbox, etc.
+
+* **_SOAR_**
+A utilização de um SOAR pode economizar muito tempo para um analista de SOC, pois ele tem a capacidade de integrar todas as demais soluções de segurança em um só lugar. Também é utilizado para criar Playbooks, que são processos e passos já configurados para a resposta a um determinado incidente, contendo um passo a passo das ações que o analista precisa executar em sua análise.
+
+* Algumas ferramentas de SOAR disponíveis: Splunk Phantom, IBM Resilient, Logsign, Demisto.
+  * (IBM Resilient)
+
+![image](https://user-images.githubusercontent.com/123386609/215611121-625128fa-3fb0-4da0-8de7-a016137e3db9.png)
+
+* **_Threat Inteligence_**
+Também conhecida como Threat Intel, é a varredura de sites, blogs, fóruns, ferramentas de comunicação, disponíveis na surface e dark web buscando identificar correlação de palavras chave de uma organização nesses ambientes, como por exemplo vazamento de dados ou vulnerabilidades sendo vendidas na dark web por hackers (Black-hat, Gray-hat). 
