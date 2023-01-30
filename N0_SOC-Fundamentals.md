@@ -80,3 +80,16 @@ Em algum momento o analista encontrará um software malicioso na rede, para ente
 * **_Thinking outside the box_**
 
 Uma das habilidades que considero mais importantes para um analista de SOC é pensar de forma criativa, pois os vetores de ataques mudam frequentemente, e pensar fora da caixa na maioria das vezes traz linhas de pensamento e soluções que não poderiam ser encontradas de outra forma.
+
+# SOLUÇÕES E SERVIÇOS DE SEGURANÇA UTILIZADAS
+
+Na profissão de SOC algumas soluções e serviços de segurança são frequentemente utilizadas em sua rotina de trabalho, entre elas temos: SIEM, SOAR, EDR, XDR, LOG MANAGEMENT, Threat Inteligence, etc.
+
+* **_SIEM_**
+É uma solução de segurança que provê logs em tempo real de eventos ocorridos no ambiente para que a partir de regras configuradas anteriormente seja possível detectar ameaças à segurança, os logs coletados podem ser filtrados para trazer melhor visualização de um evento específico ou série de eventos relacionados, a partir da análise desses logs, um analista de SOC determina quais deles são ameaças reais ou falsos positivos.
+
+* Algumas soluções conhecidas são: IBM QRadar, ArcSight ESM, FortiSIEM, Splunk, entre outros.
+
+![ArcSight ESM](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.predictiveanalyticstoday.com%2Farcsight-esm%2F&psig=AOvVaw1MBLr27Cj2Xj5XSJi2kgXR&ust=1675201110949000&source=images&cd=vfe&ved=0CBAQjRxqFwoTCPCV78qg8PwCFQAAAAAdAAAAABAK)
+
+
