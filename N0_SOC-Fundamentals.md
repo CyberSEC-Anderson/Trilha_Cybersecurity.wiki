@@ -2,9 +2,9 @@ _Autor: Anderson Silva Lima (www.linkedin.com/in/ls-anderson)_
 
 # INTRODUÇÃO - RESUMO
 
-Security Operation Center (SOC) é o nome dado ao time de segurança da informação responsável por monitorar o ambiente organizacional. Sua finalidade é detectar, analizar e responder aos incidentes de cibersegurança com o apoio de tecnologias, pessoas e processos.
+Security Operation Center (SOC) é o nome dado ao time de cybersecurity responsável por monitorar o ambiente organizacional do ponto de vista dos artefatos maliciosos que podem impactar sua empresa ou empresa cliente. Sua finalidade é detectar, analisar e responder aos incidentes de cibersegurança com o apoio de tecnologias, pessoas e processos.
 
-Existem diferentes modelos de SOC que uma empresa pode adotar dependendo de seus requisitos e orçamento disponível.
+Existem diferentes modelos de SOC que uma empresa pode adotar dependendo dos requisitos necessários e orçamento disponível.
 
 Alguns deles são:
 
@@ -21,11 +21,11 @@ Alguns deles são:
   * Neste modelo, um grupo de analistas seniores supervisionam SOC's menores numa grande região, modelo utilizado principalmente em Provedores de Telecomunicação e Agências de Defesa.
 
 
-Para possuir um SOC de sucesso é necessário que haja uma forte relação entre pessoas, processos e tecnologia:
+Um Centro de Operações de Segurança (SOC) é composto por 3 elementos, sendo eles: pessoas, processos e tecnologia, para possuir um SOC eficaz é necessário que haja uma forte relação entre eles.
 
 * **_Pessoas_**
 
-Os analistas que fazem parte do SOC precisam ser treinados e familiarizados com diferentes tipos de alertas e cenários de ataque, além de serem totalmente adaptáveis as ameaças que surgem diariamente e dispostos a demandar algum tempo realizando pesquisas eficazes.
+Os analistas que fazem parte do SOC precisam estar treinados e familiarizados com diferentes tipos de alertas e cenários de ataque, além de serem totalmente adaptáveis as variedades de ameaças que surgem diariamente e dispostos a demandar algum tempo realizando pesquisas eficientes.
 
 * **_Processos_**
 
@@ -40,15 +40,15 @@ Os papéis de cada analista do time SOC e sua Matriz de responsabilidade, precis
 
 * **_SOC Analyst_**
 
-Geralmente divididos por níveis (N1, N2, N3), de acordo com a estrutura do SOC e capacidade técnica dos analistas. Sua responsabilidade principal é classificar um alerta, buscar sua causa raiz e recomendar medidas corretivas.
+Geralmente divididos por níveis (N1, N2, N3), de acordo com a estrutura do SOC e capacidade técnica dos analistas. Sua responsabilidade principal é classificar um alerta, buscar sua causa raiz, e recomendar medidas corretivas, a profundidade da análise efetuada diante de um alerta depende do nível profissional do analista.
 
 * **_Incident Responder_**
 
-O Incident Response Officer é o analista que participará da tecção de ameaças, realiza a avaliação inicial de violações de segurança.
+O Incident Response Officer é o analista que atua na investigação aprofundada de incidentes de segurança, definindo ações corretivas a serem tomadas.
 
 * **_Threat Hunter_**
 
-Este membro da equipe tem o propósito de encontrar vulnerabilidades antes que um hacker (Black-hat, Gray-hat) possa explorá-lo.
+Este membro da equipe tem o propósito de encontrar vulnerabilidades antes que um hacker (Black-hat, Gray-hat) possa explorá-lo, deve possuir habilidades de nível especialista em uma gama de atividades para detectar e isolar as ameaças que escapam das soluções de segurança existentes.
 
 * **_Security Engineer_**
 
@@ -56,7 +56,11 @@ Mantém a infraestrutura da solução de SIEM (Security Information and Event Ma
 
 * **_SOC Manager_**
 
-Tem função de gestão, reunindo algumas responsabilidades principais, como, orçamentárias, estratégicas, liderança e gestão da operação, este nível não lida com a parte técnica e sim com a parte executiva.
+Tem função de gestão, reunindo algumas responsabilidades principais, como: orçamentárias, estratégicas, liderança e gerenciamento da operação, este nível não lida com a parte técnica e sim com a parte executiva, servindo de ponto de contato para a organização ou cliente.
+
+![image](https://user-images.githubusercontent.com/123386609/217394324-8eddb548-3692-4861-a89c-45f6a628388f.png)
+
+***
 
 # SOC ANALYST - RESPONSABILIDADES
 
