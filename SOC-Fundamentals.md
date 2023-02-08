@@ -68,7 +68,7 @@ A figura, que é originária do Instituto SANS, representa graficamente como ess
 
 Analistas do SOC são os primeiros a investigar as ameaças identificadas nos sistemas, ativos e/ou redes organizacionais, sua rotina geralmente começa com o monitoramento de filas de alertas gerados por ferramentas automatizadas, a partir deles o analista de primeiro nível deve verificar se um alerta representa um falso positivo ou um verdadeiro incidente de segurança, quando necessário realiza o escalonamento dos incidentes para analistas de níveis técnicos superiores tornando possível a contenção da ameaça.
 
-Algumas de suas funções são: examinar alertas do SIEM determinando quais ameaças são reais ou falsos positivos, utilizando diferentes produtos, serviços e soluções de segurança como: Endpoint Detection and Response (EDR), Extended Detection and Response (XDR) Log Management, SOAR, etc. As diferentes tecnologias utilizadas permitem a coleta, correlação, análise de eventos, monitoramento de ativos, controle de segurança, gerenciamento de logs, análise de vulnerabilidade, inteligência de ameaças, entre outros.
+Algumas de suas funções são: examinar alertas do SIEM determinando quais ameaças são reais ou falsos positivos, utilizando diferentes produtos, serviços e soluções de segurança como: Antivírus, Endpoint Detection and Response (EDR), Extended Detection and Response (XDR), Log Management, SOAR, etc. As diferentes tecnologias utilizadas permitem a coleta, correlação, análise de eventos, monitoramento de ativos, controle de segurança, gerenciamento de logs, análise de vulnerabilidade, inteligência de ameaças, entre outros.
 
 Porém, é importante que um analista de SOC não dependa de ferramentas ou produtos de segurança para analisar corretamente as ameaças, para que isso seja possível o profissional deve buscar competências em uma gama de setores, sendo alguns deles:
 
@@ -97,7 +97,7 @@ Uma das habilidades que considero mais importantes para um analista de SOC é pe
 Na profissão de SOC algumas soluções e serviços de segurança são frequentemente utilizadas em sua rotina de trabalho, entre elas temos: SIEM, SOAR, EDR, XDR, LOG MANAGEMENT, Threat Inteligence, etc. Embora existam diversas fabricantes de softwares o funcionamento básico de cada um não diferem um do outro, portanto neste momento entender seu conceito é o suficiente.
 
 * **_SIEM_**
-É uma solução de segurança que provê logs em tempo real de eventos ocorridos no ambiente para que a partir de regras já configuradas seja possível detectar ameaças à segurança, os logs coletados podem ser filtrados para trazer melhor visualização de um evento específico ou série de eventos relacionados, a partir da análise desses logs, um analista de SOC determina quais deles são ameaças reais ou falsos positivos.
+É uma solução de segurança que provê logs em tempo real de eventos ocorridos no ambiente para que a partir de regras pré-configuradas seja possível detectar ameaças à segurança, os logs coletados de diferentes fontes podem ser filtrados para trazer melhor visualização de um evento específico ou série de eventos relacionados, a partir da análise desses logs, um analista de SOC determina quais deles são ameaças reais ou falsos positivos.
 
 Funcionamento de um SIEM:
 
@@ -108,7 +108,7 @@ Funcionamento de um SIEM:
 
 ![image](https://user-images.githubusercontent.com/123386609/215601846-052899a9-eb89-4bfd-a492-358e7f290a36.png)
 
-Ao verificar os detalhes de um alerta é possível ter mais informações relacionados ao evento, como: Hostname, IP address, file Hash, etc.
+Ao verificar os detalhes de um alerta é possível obter mais informações referente ao evento, como: Hostname, IP address, file Hash, etc.
 
 Um bom analista sabe que nem todos os alertas enviados realmente são ameaças concretas e precisa utilizar de suas habilidades técnicas para separar falsos positivos de ameaças reais.
 
@@ -140,7 +140,7 @@ Um XDR tende a ser a mais completa solução de proteção de Endpoints, visto q
 Atualmente as soluções de Antivírus convencionais também atuam com proteção baseada em comportamento, porém as capacidades do XDR vão muito além disso, como: analise de vulnerabilidades e patches no Sistema Operacional, possibilidade de importar scripts a serem executados automaticamente nos ativos, isolamento de máquinas infectadas ou com comportamento suspeito, conseguir um live terminal do equipamento, analisar arquivos em Sandbox, etc.
 
 * **_SOAR_**
-A utilização de um SOAR pode economizar muito tempo para um analista de SOC, pois ele tem a capacidade de integrar todas as demais soluções de segurança em um só lugar. Também é utilizado para criar Playbooks, que são processos e passos já configurados para a resposta a um determinado incidente, contendo um passo a passo das ações que o analista precisa executar em sua análise.
+A utilização de um SOAR pode economizar muito tempo para um analista de SOC, pois ele tem a capacidade de integrar todas as demais soluções de segurança em um só lugar, de certa forma, é semelhante ao SIEM na medida em que agrega, correlaciona e analisa alertas. No entanto, o SOAR vai um passo além integrando inteligência contra ameaças e automatizando os fluxos de trabalho de investigação e resposta à incidentes com base em Playbooks desenvolvidos pela equipe de segurança, contendo um passo a passo das ações que o analista precisa executar em sua análise.
 
 * Algumas ferramentas de SOAR disponíveis: Splunk Phantom, IBM Resilient, Logsign, Demisto.
   * (IBM Resilient)
@@ -152,26 +152,40 @@ Também conhecida como Threat Intel, é a varredura de sites, blogs, fóruns, fe
 
 ***
 
+# INDICADOR-CHAVE DE DESEMPENHO
+
+Key Performance Indicator (KPI) são ferramentas de gestão para se realizar a medição e o consequente nível de desempenho e sucesso de uma organização ou de um determinado processo, sendo assim, podem ser projetadas para medir diferentes aspectos específicos do desempenho do SOC, para este fim cinco métricas são comumente utilizadas:
+
+* **Tempo de permanência** — o período de tempo que os atores de ameaça tem acesso a rede da empresa antes de serem detectados e seu acesso ser interrompido.
+* **Tempo médio para detectar (MTTD)** — o tempo médio que o time de SOC leva para identificar que um incidente de segurança válido ocorreu na rede.
+* **Tempo médio para responder (MTTR)** — tempo médio necessário para parar e corrigir um incidente de segurança.
+* **Tempo médio para conter (MTTC)** — o tempo necessário para impedir que o incidente cause mais danos aos ativos ou sistemas.
+* **Tempo de controle** — o tempo necessário para impedir a propagação de malware na rede.
+
+***
+
 # DICAS E TRUQUES PARA ANÁLISE
+
 1. Entenda o alerta:
-> Qual o motivo do alerta ter sido disparado?
-> Qual o nome da regra envolvida no alerta e sua descrição?
-> Qual ataque estou enfrentando?
-> Quais dispositivos aparecem no tráfego?
-> Qual a direção do tráfego?
-> Qual é a origem e qual é o destino?
-> Qual protocolo está sendo usado nessa comunicação?
+* Qual o motivo do alerta ter sido disparado?
+* Qual o nome da regra envolvida no alerta e sua descrição?
+* Qual ataque estou enfrentando?
+* Quais dispositivos aparecem no tráfego?
+* Qual a direção do tráfego?
+* Qual é a origem e qual é o destino?
+* Qual protocolo está sendo usado nessa comunicação?
 
 2. Reúna Informações:
-> Relacione os endereços IP's com os dispositivos envolvidos;
-> Quem são os donos desses IP's?
-> O tráfego é interno ou vem da Internet?
-> Caso venha da Internet, qual a reputação do IP? (Veja links úteis)
-> Caso o tráfego venha da rede interna:
-> Qual o hostname do dispositivo?
-> Quem é o usuário associado ao dispositivo?
-> Esse equipamento é compartilhado com vários usuários diferentes?
-> Quando foi o último login do usuário?
+* Relacione os endereços IP's com os dispositivos envolvidos;
+* Quem são os donos desses IP's?
+* O tráfego é interno ou vem da Internet?
+* Caso venha da Internet, qual a reputação do IP? (Veja links úteis)
+* Caso o tráfego venha da rede interna:
+* Qual o hostname do dispositivo?
+* Quem é o usuário associado ao dispositivo?
+* Esse equipamento é compartilhado com vários usuários diferentes?
+* Quando foi o último login do usuário?
+* O alerta foi disparado pela execução de um software homologado?
 
 ***
 
@@ -185,5 +199,6 @@ Também conhecida como Threat Intel, é a varredura de sites, blogs, fóruns, fe
 * https://mxtoolbox.com/
 * https://registro.br/tecnologia/ferramentas/whois/
 
+***
 
 _Autor: Anderson Silva Lima (www.linkedin.com/in/ls-anderson)_
