@@ -52,7 +52,7 @@ Este membro da equipe tem o propósito de encontrar vulnerabilidades antes que u
 
 * **_Security Engineer_**
 
-Mantém a infraestrutura da solução de SIEM (Security Information and Event Management) e produtos do SOC, esta pessoa é responsável por realizar as configurações de integração entre as soluções, por exemplo, preparar a conexão entre SIEM e SOAR (Security orchestration, automation and response).
+Mantém a infraestrutura da solução de SIEM (Security Information and Event Management) e demais soluções de segurança do SOC. Esta pessoa é responsável por realizar as configurações de integração entre as soluções, por exemplo, preparar a conexão entre SIEM e SOAR (Security orchestration, automation and response).
 
 * **_SOC Manager_**
 
@@ -66,12 +66,11 @@ A figura, que é originária do Instituto SANS, representa graficamente como ess
 
 # SOC ANALYST - RESPONSABILIDADES
 
-Analistas do SOC são os primeiros a investigar as ameaças identificadas nos sistemas/rede organizacionais, quando necessário realiza o escalonamento dos incidentes para analistas de níveis técnicos superiores tornando possível a contenção da ameaça.
+Analistas do SOC são os primeiros a investigar as ameaças identificadas nos sistemas, ativos e/ou redes organizacionais, sua rotina geralmente começa com o monitoramento de filas de alertas gerados por ferramentas automatizadas, a partir deles o analista de primeiro nível deve verificar se um alerta representa um falso positivo ou um verdadeiro incidente de segurança, quando necessário realiza o escalonamento dos incidentes para analistas de níveis técnicos superiores tornando possível a contenção da ameaça.
 
-Algumas de suas funções de rotina são:
-Examinar alertas do SIEM determinando quais ameaças são reais ou falsos positivos, utilizando diferentes produtos, serviços e soluções de segurança como: Endpoint Detection and Response (EDR), Extended Detection and Response (XDR) Log Management e SOAR.
+Algumas de suas funções são: examinar alertas do SIEM determinando quais ameaças são reais ou falsos positivos, utilizando diferentes produtos, serviços e soluções de segurança como: Endpoint Detection and Response (EDR), Extended Detection and Response (XDR) Log Management, SOAR, etc. As diferentes tecnologias utilizadas permitem a coleta, correlação, análise de eventos, monitoramento de ativos, controle de segurança, gerenciamento de logs, análise de vulnerabilidade, inteligência de ameaças, entre outros.
 
-Porém, é importante que um analista de SOC não dependa de ferramentas ou produtos de segurança para analisar corretamente as ameaças. Para que isso seja possível o profissional deve buscar competências em uma gama de setores, sendo alguns deles:
+Porém, é importante que um analista de SOC não dependa de ferramentas ou produtos de segurança para analisar corretamente as ameaças, para que isso seja possível o profissional deve buscar competências em uma gama de setores, sendo alguns deles:
 
 * **_Operating Systems (O.S.)_**
 
@@ -99,6 +98,10 @@ Na profissão de SOC algumas soluções e serviços de segurança são frequente
 
 * **_SIEM_**
 É uma solução de segurança que provê logs em tempo real de eventos ocorridos no ambiente para que a partir de regras já configuradas seja possível detectar ameaças à segurança, os logs coletados podem ser filtrados para trazer melhor visualização de um evento específico ou série de eventos relacionados, a partir da análise desses logs, um analista de SOC determina quais deles são ameaças reais ou falsos positivos.
+
+Funcionamento de um SIEM:
+
+![image](https://user-images.githubusercontent.com/123386609/217398359-2b088a3f-f348-4a58-8364-34ac56901164.png)
 
 * Algumas soluções conhecidas são: IBM QRadar, ArcSight ESM, FortiSIEM, Splunk, entre outros.
   * (ArcSight ESM)
