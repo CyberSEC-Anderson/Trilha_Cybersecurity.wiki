@@ -29,7 +29,7 @@ Os analistas que fazem parte do SOC precisam estar treinados e familiarizados co
 
 * **_Processos_**
 
-Para ganhar maturidade é preciso estar alinhado com diferentes tipos de requisitos de segurança, como: NIST, PCI e HIPAA. Processos exigem extrema padronização de ações para garantir que nada passe despercebido e nenhum ponto que deveria haver atenção está sendo deixado de lado.
+Para ganhar maturidade é preciso estar alinhado com diferentes tipos de requisitos de segurança, como: NIST, PCI e HIPAA. Processos exigem extrema padronização de ações para garantir que nada passe despercebido e nenhum ponto em que deveria haver atenção está sendo deixado de lado.
 
 * **_Tecnologias_**
 
@@ -57,6 +57,8 @@ Mantém a infraestrutura da solução de SIEM (Security Information and Event Ma
 * **_SOC Manager_**
 
 Tem função de gestão, reunindo algumas responsabilidades principais, como: orçamentárias, estratégicas, liderança e gerenciamento da operação, este nível não lida com a parte técnica e sim com a parte executiva, servindo de ponto de contato para a organização ou cliente.
+
+A figura, que é originária do Instituto SANS, representa graficamente como essas funções interagem entre si:
 
 ![image](https://user-images.githubusercontent.com/123386609/217394324-8eddb548-3692-4861-a89c-45f6a628388f.png)
 
@@ -86,6 +88,10 @@ Em algum momento o analista encontrará um software malicioso na rede, para ente
 * **_Thinking outside the box_**
 
 Uma das habilidades que considero mais importantes para um analista de SOC é pensar de forma criativa, pois os vetores de ataques mudam frequentemente, e pensar fora da caixa na maioria das vezes traz linhas de pensamento e soluções que não poderiam ser encontradas de outra forma.
+
+![image](https://user-images.githubusercontent.com/123386609/217395224-8f0fdcb8-5901-475d-8056-0d55505cee13.png)
+
+***
 
 # SOLUÇÕES E SERVIÇOS DE SEGURANÇA UTILIZADAS
 
@@ -141,6 +147,8 @@ A utilização de um SOAR pode economizar muito tempo para um analista de SOC, p
 * **_Threat Inteligence_**
 Também conhecida como Threat Intel, é a varredura de sites, blogs, fóruns, ferramentas de comunicação, disponíveis na surface e dark web buscando identificar correlação de palavras chave de uma organização nesses ambientes, como por exemplo vazamento de dados ou vulnerabilidades sendo vendidas na dark web por hackers (Black-hat, Gray-hat).
 
+***
+
 # DICAS E TRUQUES PARA ANÁLISE
 1. Entenda o alerta:
 > Qual o motivo do alerta ter sido disparado?
@@ -161,6 +169,8 @@ Também conhecida como Threat Intel, é a varredura de sites, blogs, fóruns, fe
 > Quem é o usuário associado ao dispositivo?
 > Esse equipamento é compartilhado com vários usuários diferentes?
 > Quando foi o último login do usuário?
+
+***
 
 # LINKS ÚTEIS - TESTES ONLINE
 
